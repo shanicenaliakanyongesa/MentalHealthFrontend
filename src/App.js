@@ -14,7 +14,6 @@ ChartJS.register(ArcElement, Tooltip, Legend, CategoryScale, LinearScale, PointE
 
 function App() {
   const [token, setToken] = useState(localStorage.getItem('mindtrack_token'));
-  const [user, setUser] = useState(null);
 
   useEffect(() => {
     if (token) {
@@ -26,8 +25,8 @@ function App() {
       })
       .then(res => res.json())
       .then(data => {
-        if (data.username) {
-          setUser(data);
+        if (!data.username) {
+          logout();
         }
       })
       .catch(() => {
@@ -44,7 +43,6 @@ function App() {
   const logout = () => {
     localStorage.removeItem('mindtrack_token');
     setToken(null);
-    setUser(null);
   };
 
   return (
