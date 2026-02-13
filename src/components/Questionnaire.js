@@ -47,7 +47,7 @@ function Questionnaire({ token }) {
     setLoading(true);
     try {
       const response = await axios.post(
-        'http://localhost:8000/api/questionnaire/submit',
+        'https://mentalhealthbackend-mkk3.onrender.com/api/questionnaire/submit',
         formData,
         { headers: { Authorization: `Bearer ${token}` } }
       );

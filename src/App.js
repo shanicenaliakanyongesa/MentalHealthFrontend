@@ -19,7 +19,7 @@ function App() {
   useEffect(() => {
     if (token) {
       // Fetch user info
-      fetch('http://localhost:8000/api/auth/me', {
+      fetch('https://mentalhealthbackend-mkk3.onrender.com/api/auth/me', {
         headers: {
           'Authorization': `Bearer ${token}`
         }

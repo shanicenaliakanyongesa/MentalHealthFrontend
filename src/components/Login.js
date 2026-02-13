@@ -18,7 +18,7 @@ function Login({ onLogin }) {
       formData.append('username', username);
       formData.append('password', password);
 
-      const response = await axios.post('http://localhost:8000/api/auth/login', formData, {
+      const response = await axios.post('https://mentalhealthbackend-mkk3.onrender.com/api/auth/login', formData, {
         headers: {
           'Content-Type': 'multipart/form-data'
         }

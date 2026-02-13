@@ -13,7 +13,7 @@ function Overview({ token }) {
 
   const fetchHistory = async () => {
     try {
-      const response = await axios.get('http://localhost:8000/api/predictions/history?limit=30', {
+      const response = await axios.get('https://mentalhealthbackend-mkk3.onrender.com/api/predictions/history?limit=30', {
         headers: { Authorization: `Bearer ${token}` }
       });
       setHistory(response.data);

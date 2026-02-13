@@ -16,19 +16,19 @@ function Progress({ token }) {
     setLoading(true);
     try {
       // Fetch prediction history
-      const historyRes = await axios.get('http://localhost:8000/api/predictions/history?limit=30', {
+      const historyRes = await axios.get('https://mentalhealthbackend-mkk3.onrender.com/api/predictions/history?limit=30', {
         headers: { Authorization: `Bearer ${token}` }
       });
       setPredictions(historyRes.data);
 
       // Fetch trends
-      const trendsRes = await axios.get('http://localhost:8000/api/predictions/trends?days=30', {
+      const trendsRes = await axios.get('https://mentalhealthbackend-mkk3.onrender.com/api/predictions/trends?days=30', {
         headers: { Authorization: `Bearer ${token}` }
       });
       setTrends(trendsRes.data);
 
       // Fetch insights
-      const insightsRes = await axios.get('http://localhost:8000/api/predictions/insights', {
+      const insightsRes = await axios.get('https://mentalhealthbackend-mkk3.onrender.com/api/predictions/insights', {
         headers: { Authorization: `Bearer ${token}` }
       });
       setInsights(insightsRes.data);

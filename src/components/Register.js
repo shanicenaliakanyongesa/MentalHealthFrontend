@@ -29,7 +29,7 @@ function Register() {
     setLoading(true);
 
     try {
-      await axios.post('http://localhost:8000/api/auth/signup', {
+      await axios.post('https://mentalhealthbackend-mkk3.onrender.com/api/auth/signup', {
         username,
         email,
         password,

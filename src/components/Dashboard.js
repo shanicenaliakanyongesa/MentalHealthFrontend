@@ -14,13 +14,13 @@ function Dashboard({ token }) {
   const fetchData = async () => {
     try {
       // Fetch latest prediction
-      const predictionRes = await axios.get('http://localhost:8000/api/predictions/latest', {
+      const predictionRes = await axios.get('https://mentalhealthbackend-mkk3.onrender.com/api/predictions/latest', {
         headers: { Authorization: `Bearer ${token}` }
       });
       setLatestPrediction(predictionRes.data);
 
       // Fetch prediction history
-      const historyRes = await axios.get('http://localhost:8000/api/predictions/history?limit=5', {
+      const historyRes = await axios.get('https://mentalhealthbackend-mkk3.onrender.com/api/predictions/history?limit=5', {
         headers: { Authorization: `Bearer ${token}` }
       });
       setRecentHistory(historyRes.data);

@@ -18,10 +18,10 @@ function Statistics({ token }) {
     setLoading(true);
     try {
       // Fetch all statistics
-      const overview = await axios.get('http://localhost:8000/api/statistics/overview');
-      const demo = await axios.get('http://localhost:8000/api/statistics/demographics');
-      const emo = await axios.get('http://localhost:8000/api/statistics/mental-health/emotions');
-      const risk = await axios.get('http://localhost:8000/api/statistics/mental-health/risk-factors');
+      const overview = await axios.get('https://mentalhealthbackend-mkk3.onrender.com/api/statistics/overview');
+      const demo = await axios.get('https://mentalhealthbackend-mkk3.onrender.com/api/statistics/demographics');
+      const emo = await axios.get('https://mentalhealthbackend-mkk3.onrender.com/api/statistics/mental-health/emotions');
+      const risk = await axios.get('https://mentalhealthbackend-mkk3.onrender.com/api/statistics/mental-health/risk-factors');
       
       setStats(overview.data);
       setDemographics(demo.data);
